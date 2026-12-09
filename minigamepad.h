@@ -1479,9 +1479,9 @@ typedef void (*mg_proc)(void); /* function pointer equivalent of void* */
 MG_API void mg_xinput_fetch_gamepads(mg_gamepads* gamepads, mg_events* events);
 
 mg_gamepad* mg_xinput_list[XUSER_MAX_COUNT];
-typedef DWORD (* PFN_XInputGetState)(DWORD,XINPUT_STATE*);
-typedef DWORD (* PFN_XInputGetCapabilities)(DWORD,DWORD,XINPUT_CAPABILITIES*);
-typedef DWORD (* PFN_XInputGetKeystroke)(DWORD, DWORD, PXINPUT_KEYSTROKE);
+typedef DWORD (WINAPI * PFN_XInputGetState)(DWORD,XINPUT_STATE*);
+typedef DWORD (WINAPI * PFN_XInputGetCapabilities)(DWORD,DWORD,XINPUT_CAPABILITIES*);
+typedef DWORD (WINAPI * PFN_XInputGetKeystroke)(DWORD, DWORD, PXINPUT_KEYSTROKE);
 typedef HRESULT (WINAPI * PFN_DirectInput8Create)(HINSTANCE,DWORD,REFIID,LPVOID*,LPUNKNOWN);
 typedef HRESULT (WINAPI * PFN_GameInputCreate)(void* gameinput);
 
